@@ -32,7 +32,7 @@ jobs:
       - name: Download Three.js for offline gameplay
         run: |
           curl --fail --location --retry 3 \
-            https://cdnjs.cloudflare.com/ajax/libs/three.js/0.128.0/three.min.js \
+            https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js \
             --output app/src/main/assets/three.min.js
           test "$(wc -c < app/src/main/assets/three.min.js)" -gt 100000
 
